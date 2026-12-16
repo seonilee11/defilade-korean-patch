@@ -4,7 +4,7 @@ Korean localization and single-player tactical menu for **Defilade**.
 
 ![cover](images/cover_combined.png)
 
-v0.2.0 · Windows · Early Access 정식판 · 필요: [DefiladeSE](https://www.nexusmods.com/defilade/mods/3) (모드 로더)
+v0.2.1 · Windows · Early Access 정식판 · 필요: [DefiladeSE](https://www.nexusmods.com/defilade/mods/3) (모드 로더)
 
 넥서스: https://www.nexusmods.com/defilade/mods/121
 
@@ -32,7 +32,7 @@ v0.2.0 · Windows · Early Access 정식판 · 필요: [DefiladeSE](https://www.
 
 - 자원 무한, 즉시 생산·건설, 연구 모두 완료, 병력 상한
 - 병사·차량·건물 무적, 탄약 무한, 제압 무시, 선택 유닛만 무적
-- 맵을 클릭한 곳에 분대·차량·헬기 소환, 공습·포격
+- 맵을 클릭한 곳에 분대·차량·헬기 소환(내 진영 것만), 공습·포격
 - 다음 웨이브 부르기, 웨이브·티켓·사기 조정, 난이도 비율
 - 전장 정보, 안개 걷기, 게임 속도 0.1~4배, HUD 숨기기·카메라 시점
 - 프리셋 저장, Ctrl+1~9 단축키

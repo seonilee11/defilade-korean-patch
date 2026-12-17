@@ -4,7 +4,7 @@ Korean localization and single-player tactical menu for **Defilade**.
 
 ![cover](images/cover_combined.png)
 
-v0.2.2 · Windows · Early Access 정식판 · 필요: [DefiladeSE](https://www.nexusmods.com/defilade/mods/3) (모드 로더)
+v0.2.3 · Windows · Early Access 정식판 · 필요: [DefiladeSE](https://www.nexusmods.com/defilade/mods/3) (모드 로더)
 
 넥서스: https://www.nexusmods.com/defilade/mods/121
 
